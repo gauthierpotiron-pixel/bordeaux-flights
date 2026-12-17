@@ -1,12 +1,12 @@
 {
   "train_rows": 9801,
-  "test_rows": 883,
+  "test_rows": 909,
   "test_from": "2026-11-18",
   "test_to": "2026-12-16",
-  "late_share_test": 0.307,
-  "auc": 0.659,
-  "auc_airline_only": 0.56,
-  "brier": 0.197,
+  "late_share_test": 0.308,
+  "auc": 0.655,
+  "auc_airline_only": 0.555,
+  "brier": 0.199,
   "importance": {
     "flight_rate": 0.197,
     "flight_avg_delay": 0.115,
