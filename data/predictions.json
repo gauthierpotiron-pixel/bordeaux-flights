@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 20:07",
+ "generated_at": "2026-12-19 23:10",
  "model": {
   "auc": 0.655,
   "evaluated_on": "2026-11-20 → 2026-12-18",
@@ -957,8 +957,8 @@
    "announced_delay": null,
    "estimated_schedule": false,
    "weather_label": "Pluie",
-   "weather_temp": 11.0,
-   "weather_wind": 26.6,
+   "weather_temp": 10.8,
+   "weather_wind": 24.6,
    "weather_precip": 1.5,
    "avg_delay_flight": 12.7,
    "avg_delay_airline": 18.7,
@@ -983,8 +983,8 @@
    "announced_delay": null,
    "estimated_schedule": false,
    "weather_label": "Pluie",
-   "weather_temp": 11.0,
-   "weather_wind": 26.6,
+   "weather_temp": 10.8,
+   "weather_wind": 24.6,
    "weather_precip": 1.5,
    "avg_delay_flight": 31.0,
    "avg_delay_airline": 18.7,
@@ -1009,9 +1009,9 @@
    "announced_delay": null,
    "estimated_schedule": true,
    "weather_label": "Pluie",
-   "weather_temp": 10.2,
-   "weather_wind": 35.3,
-   "weather_precip": 3.0,
+   "weather_temp": 10.0,
+   "weather_wind": 30.9,
+   "weather_precip": 4.2,
    "avg_delay_flight": 71.3,
    "avg_delay_airline": 65.2,
    "probabilite_retard": 60.0,
@@ -1352,11 +1352,11 @@
    "weather_precip": 0.6,
    "avg_delay_flight": 11.3,
    "avg_delay_airline": 13.0,
-   "probabilite_retard": 28.3,
+   "probabilite_retard": 27.2,
    "risk_level": "green",
    "label_retard": "Faible risque de retard",
    "prediction_type": "J-1",
-   "predicted_at": "2026-12-19 20:07"
+   "predicted_at": "2026-12-19 23:10"
   },
   {
    "date": "2026-12-20",
@@ -1690,11 +1690,11 @@
    "weather_precip": 5.9,
    "avg_delay_flight": 10.6,
    "avg_delay_airline": 18.7,
-   "probabilite_retard": 45.6,
+   "probabilite_retard": 47.1,
    "risk_level": "yellow",
    "label_retard": "Retard possible",
    "prediction_type": "J-1",
-   "predicted_at": "2026-12-19 16:03"
+   "predicted_at": "2026-12-19 23:10"
   },
   {
    "date": "2026-12-20",
@@ -1716,11 +1716,11 @@
    "weather_precip": 5.9,
    "avg_delay_flight": 18.2,
    "avg_delay_airline": 13.0,
-   "probabilite_retard": 42.1,
+   "probabilite_retard": 43.3,
    "risk_level": "yellow",
    "label_retard": "Retard possible",
    "prediction_type": "J-1",
-   "predicted_at": "2026-12-19 10:15"
+   "predicted_at": "2026-12-19 23:10"
   },
   {
    "date": "2026-12-20",
@@ -1742,11 +1742,11 @@
    "weather_precip": 5.9,
    "avg_delay_flight": 27.3,
    "avg_delay_airline": 26.3,
-   "probabilite_retard": 48.4,
+   "probabilite_retard": 47.2,
    "risk_level": "yellow",
    "label_retard": "Retard possible",
    "prediction_type": "J-1",
-   "predicted_at": "2026-12-19 16:03"
+   "predicted_at": "2026-12-19 23:10"
   },
   {
    "date": "2026-12-20",
@@ -1768,11 +1768,11 @@
    "weather_precip": 5.9,
    "avg_delay_flight": 23.5,
    "avg_delay_airline": 18.7,
-   "probabilite_retard": 54.6,
+   "probabilite_retard": 56.1,
    "risk_level": "orange",
    "label_retard": "Retard probable",
    "prediction_type": "J-1",
-   "predicted_at": "2026-12-19 20:07"
+   "predicted_at": "2026-12-19 23:10"
   },
   {
    "date": "2026-12-20",
